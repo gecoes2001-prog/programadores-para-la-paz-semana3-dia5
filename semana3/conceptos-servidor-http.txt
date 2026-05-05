@@ -1,47 +1,60 @@
 Conceptos básicos de servidor y HTTP – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Genaro Coavas 
+Fecha:05/05/2026
+Nombre de la rama:Genaro_coavas
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un cliente en la web?
 
-Respuesta:
+Respuesta:Es el dispositivo o programa que pide información al
+servidor. Por ejemplo, el navegador Chrome cuando abrimos una
+página.
 
 2. ¿Qué es un servidor?
 
-Respuesta:
+Respuesta:Es una computadora o programa que recibe las
+peticiones del cliente y le devuelve la información que pide.
 
 3. ¿Qué es HTTP explicado de forma sencilla?
 
-Respuesta:
+Respuesta:Es el idioma o protocolo que usan el cliente y el
+servidor para entenderse cuando se comunican por internet.
 
 4. ¿Qué es una request o solicitud?
 
-Respuesta:
+Respuesta:Es el mensaje que envía el cliente al servidor
+pidiendo algo, como "dame esta página" o "envía estos datos".
 
 5. ¿Qué es una response o respuesta?
 
-Respuesta:
+Respuesta:Es el mensaje que devuelve el servidor al cliente con
+la información que pidió o un mensaje de error si algo falló.
 
 6. ¿Para qué sirve el método GET?
 
-Respuesta:
+Respuesta:Sirve para pedir información al servidor.
+Por ejemplo, cuando abres http://localhost:3000
+estás pidiendo que te muestre la página.
 
 7. ¿Para qué sirve el método POST?
 
-Respuesta:
+Respuesta:Sirve para enviar información al servidor. En esta
+práctica, se usa para enviar nuevas propuestas a la plataforma.
 
 8. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta:Ejecuta el archivo servidor.js que levanta el 
+servidor local en tu computadora.
 
 9. ¿Qué mensaje viste al abrir http://localhost:3000?
 
-Respuesta:
+Respuesta:el mensaje que sale es: Bienvenida comunidad. Este es el servidor de participación
 
 10. ¿Cómo se relaciona un servidor con una plataforma participativa?
 
-Respuesta:
+Respuesta:El servidor es el encargado de recibir las
+propuestas que envían los usuarios (POST), guardarlas y 
+mostrarlas cuando otros usuarios las pidan (GET). Sin el
+servidor, la plataforma no podría funcionar.

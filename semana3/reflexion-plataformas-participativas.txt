@@ -1,8 +1,8 @@
 Reflexión sobre plataformas participativas – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Genaro Coavas 
+Fecha:05/05/2026
+Nombre de la rama:Genaro_coavas
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,18 @@ En tu respuesta menciona al menos dos de estas ideas:
 - transparencia
 - responsabilidad digital
 
-Respuesta:
+Respuesta:Una plataforma participativa debe permitir consultar
+información y enviar propuestas porque sin eso no hay 
+verdadera participación ciudadana. Si las personas  solo 
+puede leer pero no puede aportar, la plataforma es un folleto
+digital, no un espacio de diálogo. Además, la transparencia
+exige que los datos sean accesibles para todos, no solo para
+quienes administran el sistema. Cuando cualquier persona puede
+revisar qué propuestas existen y quién las envió, se genera
+confianza en el proceso. La recepción de propuestas permite 
+que las ideas de la comunidad lleguen a quienes toman decisiones.
+Sin este canal de ida y vuelta, la plataforma pierde su
+propósito democrático. Por eso los métodos GET y POST son 
+tan importantes: uno muestra, el otro recibe, y juntos 
+construyen una comunicación real entre ciudadanos
+e instituciones.
